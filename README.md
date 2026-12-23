@@ -13,7 +13,7 @@ Open `public/index.html` or serve the `public` directory. The homepage, three se
 ## Deployment
 Import or link the repository in Netlify. The publishing folder is `public`. No build command is required. Keep local Netlify state and secrets out of Git.
 
-Enable Netlify form detection before deploying. When Netlify registers `wildcat-quote`, the secure hosted pages expose direct submission. Offline and unprocessed pages provide a draft to email or copy. Set up sales notifications for david@wildcatupfit.com and confirm the recipient if asked. Verify receipt before directing traffic to the site.
+Enable Netlify form detection before deploying. When Netlify registers `wildcat-quote`, the secure hosted pages expose direct submission. Offline and unprocessed pages provide a draft to email or copy. The public address `sales@wildcatupfit.com` is an alias for David’s mailbox. Keep Netlify quote notifications going directly to his mailbox and confirm the recipient if asked. Verify receipt before directing traffic to the site.
 
 ## Search
 Keep canonical URLs, structured business information, contact information and the sitemap consistent with the final domain. After launch, check the public pages, crawler access, and the sitemap in Google Search Console and Bing Webmaster Tools. Add field examples and reviews only with customer permission.

@@ -119,11 +119,11 @@ lead.addEventListener('submit',async e=>{
   if(!res.ok)throw Error();
   last=key;pending=false;sync()
  }catch(err){
-  pending=false;sync();txt('formNote','We could not confirm receipt. Your details are still here. Please email david@wildcatupfit.com using the draft below.')
+  pending=false;sync();txt('formNote','We could not confirm receipt. Your details are still here. Please email sales@wildcatupfit.com using the draft below.')
  }finally{$('edit').disabled=false}
 });
 function updateLink(){
- const link='mailto:david@wildcatupfit.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(val('message').replace(/\r?\n/g,'\r\n'));
+ const link='mailto:sales@wildcatupfit.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(val('message').replace(/\r?\n/g,'\r\n'));
  $('send').href=link;
  $('send').hidden=!val('message');
  if(!posted)txt('status',link.length>1950?'This is a long email. Copy the request first in case your email app shortens it.':'')
