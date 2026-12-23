@@ -1,0 +1,17 @@
+# Keep the original path and query string on the primary Wildcat website.
+http://autowrapsanantonio.com/* https://wildcatupfit.com/:splat 301!
+https://autowrapsanantonio.com/* https://wildcatupfit.com/:splat 301!
+http://www.autowrapsanantonio.com/* https://wildcatupfit.com/:splat 301!
+https://www.autowrapsanantonio.com/* https://wildcatupfit.com/:splat 301!
+http://fleetwrapsanantonio.com/* https://wildcatupfit.com/:splat 301!
+https://fleetwrapsanantonio.com/* https://wildcatupfit.com/:splat 301!
+http://www.fleetwrapsanantonio.com/* https://wildcatupfit.com/:splat 301!
+https://www.fleetwrapsanantonio.com/* https://wildcatupfit.com/:splat 301!
+http://wildcatupfitters.com/* https://wildcatupfit.com/:splat 301!
+https://wildcatupfitters.com/* https://wildcatupfit.com/:splat 301!
+http://www.wildcatupfitters.com/* https://wildcatupfit.com/:splat 301!
+https://www.wildcatupfitters.com/* https://wildcatupfit.com/:splat 301!
+http://wildcatupfitting.com/* https://wildcatupfit.com/:splat 301!
+https://wildcatupfitting.com/* https://wildcatupfit.com/:splat 301!
+http://www.wildcatupfitting.com/* https://wildcatupfit.com/:splat 301!
+https://www.wildcatupfitting.com/* https://wildcatupfit.com/:splat 301!
